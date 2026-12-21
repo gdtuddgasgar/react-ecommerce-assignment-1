@@ -22,6 +22,7 @@ function App() {
             image={product.image}
             onAddToCart={() => setCartCount(cartCount + 1)}
           />
+
         ))}
       </div>
     </div>
